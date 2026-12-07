@@ -774,12 +774,21 @@
   }
   body.edit-on .annotation-drag-handle{display:block;}
   .annotation-drag-handle:active{cursor:grabbing;}
+  /* this toolbar is shown unconditionally in Edit Mode, not on hover: a floating absolute
+     toolbar that only appears on :hover has two failure modes reaching it with the mouse --
+     a visual gap between it and the annotation creates a dead strip of plain page background
+     to cross, and even with that gap closed, the toolbar can render much wider than the
+     annotation's own narrow dot+handle hit-box, so a diagonal path toward a control on its
+     far side can exit that narrow box before ever entering the toolbar's. Either way :hover
+     drops mid-journey and the toolbar (display:none by default) disappears before the
+     control can be clicked. Edit Mode already force-opens every annotation's text card (see
+     .annotation-layer--labeled .annotation-text below), so showing its toolbar
+     unconditionally too is the same precedent, not new clutter. */
   .annotation-toolbar{
-    display:none;position:absolute;bottom:100%;left:0;margin-bottom:6px;gap:4px;align-items:center;
+    display:none;position:absolute;bottom:100%;left:0;gap:4px;align-items:center;
     background:#413c3f;border-radius:8px;padding:5px;box-shadow:0 10px 24px rgba(0,0,0,.4);white-space:nowrap;
   }
-  body.edit-on .annotation:focus-within .annotation-toolbar,
-  body.edit-on .annotation:hover .annotation-toolbar{display:flex;}
+  body.edit-on .annotation-toolbar{display:flex;}
   .annotation-toolbar select, .annotation-toolbar button, .annotation-toolbar input[type=color]{
     font-size:11px;border-radius:4px;border:1px solid rgba(13,191,219,.4);background:#2f2b2d;color:#0dbfdb;
     padding:2px 4px;cursor:pointer;
