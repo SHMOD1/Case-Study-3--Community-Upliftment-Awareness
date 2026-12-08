@@ -1662,7 +1662,7 @@
         {
           "id": "idc1o2xc5",
           "pageType": "grid",
-          "year": "2026",
+          "year": "",
           "title": "Scale of Water Infrastructure",
           "caption": "",
           "media": {
@@ -1722,8 +1722,8 @@
         {
           "id": "idaco0slx",
           "pageType": "grid",
-          "year": "2026",
-          "title": "New Entry",
+          "year": "",
+          "title": "Three Projects, Three Approaches",
           "caption": "",
           "media": {
             "kind": "image",
@@ -2022,7 +2022,7 @@
         {
           "id": "id7xjqu5t",
           "pageType": "grid",
-          "year": "2026",
+          "year": "",
           "title": "Challenges",
           "caption": "",
           "media": {
@@ -2199,7 +2199,7 @@
         {
           "id": "id5d0r6h0",
           "pageType": "grid",
-          "year": "2026",
+          "year": "",
           "title": "Method of Collective Action",
           "caption": "",
           "media": {
@@ -2259,7 +2259,7 @@
         {
           "id": "idzquwfyv",
           "pageType": "grid",
-          "year": "2026",
+          "year": "",
           "title": "Key Questions Approach Urban Challenges",
           "caption": "",
           "media": {
@@ -2319,7 +2319,7 @@
         {
           "id": "id5cl9acs",
           "pageType": "grid",
-          "year": "2026",
+          "year": "",
           "title": "Key Questions to Approach Urban Challenges",
           "caption": "",
           "media": {
@@ -2471,7 +2471,7 @@
         {
           "id": "idsbmjmas",
           "pageType": "grid",
-          "year": "2026",
+          "year": "",
           "title": "THE CHALLENGE — MAKING ROOM FOR WATER",
           "caption": "",
           "media": {
@@ -2556,7 +2556,7 @@
         {
           "id": "idjwe76q4",
           "pageType": "grid",
-          "year": "2026",
+          "year": "",
           "title": "DESIGN DECISIONS-Turning the park into a water-management system",
           "caption": "",
           "media": {
@@ -2630,7 +2630,7 @@
         {
           "id": "idzv1h8ss",
           "pageType": "grid",
-          "year": "2026",
+          "year": "",
           "title": "DESIGN DECISIONS-Turning the park into a water-management system",
           "caption": "",
           "media": {
@@ -2723,8 +2723,8 @@
         {
           "id": "id3bjj4rq",
           "pageType": "grid",
-          "year": "2026",
-          "title": "New Entry",
+          "year": "",
+          "title": "Infrastructure as Public Realm",
           "caption": "",
           "media": {
             "kind": "image",
@@ -2890,7 +2890,7 @@
         {
           "id": "idjhadfei",
           "pageType": "grid",
-          "year": "2026",
+          "year": "",
           "title": "THE CHALLENGE — A WATERWAY CUT OFF FROM PUBLIC LIFE",
           "caption": "",
           "media": {
@@ -3001,7 +3001,7 @@
         {
           "id": "idxzvqg00",
           "pageType": "grid",
-          "year": "2026",
+          "year": "",
           "title": "Who Made it Happen?",
           "caption": "",
           "media": {
@@ -3075,7 +3075,7 @@
         {
           "id": "id8mmeadc",
           "pageType": "sequence",
-          "year": "2026",
+          "year": "",
           "title": "Six Design Decisions",
           "caption": "",
           "media": {
@@ -3165,7 +3165,7 @@
         {
           "id": "idcgrmcrn",
           "pageType": "sequence",
-          "year": "2026",
+          "year": "",
           "title": "The Market",
           "caption": "",
           "media": {
@@ -3242,8 +3242,8 @@
         {
           "id": "idbbj6k90",
           "pageType": "background",
-          "year": "2026",
-          "title": "New Entry",
+          "year": "",
+          "title": "A Market That Didn't Return",
           "caption": "",
           "media": {
             "kind": "image",
@@ -3338,8 +3338,8 @@
         {
           "id": "idjscr07k",
           "pageType": "grid",
-          "year": "2026",
-          "title": "New Entry",
+          "year": "",
+          "title": "Steps Toward Shared Stewardship",
           "caption": "",
           "media": {
             "kind": "image",
@@ -3412,8 +3412,8 @@
         {
           "id": "idncbbd5a",
           "pageType": "grid",
-          "year": "2026",
-          "title": "New Entry",
+          "year": "",
+          "title": "Questions Worth Asking Along the Way",
           "caption": "",
           "media": {
             "kind": "image",
@@ -4842,7 +4842,7 @@
     const key = activeChapterId + "|" + (activeEntryId || "");
     const popup = $("positionPopup");
     $("positionPopupChapter").textContent = chapter.title;
-    $("positionPopupEntry").textContent = entry ? `${entry.year} — ${entryLabel(entry)}` : "Introduction";
+    $("positionPopupEntry").textContent = entry ? (entry.year ? `${entry.year} — ${entryLabel(entry)}` : entryLabel(entry)) : "Introduction";
     popup.classList.add("visible");
     if(key !== lastPopupKey){
       lastPopupKey = key;
