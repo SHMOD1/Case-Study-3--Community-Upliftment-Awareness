@@ -5922,7 +5922,7 @@
   }
   // keeps this case study's media in its own R2 prefix, separate from other dashboards
   // sharing the same bucket/worker
-  const CLOUDFLARE_FOLDER_PREFIX = "case_study-2/";
+  const CLOUDFLARE_FOLDER_PREFIX = "case_study-3/";
   async function uploadToCloudflare(workerUrl, secret, path, body, mime){
     const url = `${workerUrl.replace(/\/$/, "")}/${path.split("/").map(encodeURIComponent).join("/")}`;
     const res = await fetch(url, {
