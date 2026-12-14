@@ -3855,7 +3855,8 @@
     const idAttrs = `data-callout-scope="${scope}"` +
       (chapterId ? ` data-chapter-id="${chapterId}"` : "") +
       (entryId ? ` data-entry-id="${entryId}"` : "");
-    if(!c.enabled){
+    const hasContent = !!((c.text && c.text.trim()) || (c.media && c.media.src));
+    if(!c.enabled || !hasContent){
       return `<button type="button" class="callout-add-btn edit-only" data-act="addCallout" ${idAttrs}>+ Add popup box</button>`;
     }
     const bindType = scope + "CalloutText";
